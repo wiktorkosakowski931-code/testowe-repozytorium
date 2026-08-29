@@ -1,3 +1,2 @@
 print("Hello");
-print("two");\
-print("hello");
+print("two");
